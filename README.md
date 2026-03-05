@@ -7,10 +7,31 @@ A production-ready FastAPI microservice that splits audio files into segments ba
 - Python 3.10+
 - [FFmpeg](https://ffmpeg.org/download.html) installed and on `PATH`
 
-## Install dependencies
+## Setup
+
+**1. Create and activate a virtual environment**
+
+```bash
+# Create
+python3 -m venv .venv
+
+# Activate (macOS/Linux)
+source .venv/bin/activate
+
+# Activate (Windows)
+.venv\Scripts\activate
+```
+
+**2. Install dependencies**
 
 ```bash
 pip install -r requirements.txt
+```
+
+**3. Deactivate when done**
+
+```bash
+deactivate
 ```
 
 ## Run the service
